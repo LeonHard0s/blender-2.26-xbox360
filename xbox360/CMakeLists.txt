@@ -1,0 +1,11 @@
+# Liga o Blender (ja compilado por compilar_360.sh) com a parte do 360 e gera o .xex
+cmake_minimum_required(VERSION 3.25)
+project(blender360 C CXX)
+file(GLOB OBJETOS "${PECAS}/obj/*.o")
+add_executable(blender360 placa_360.c)
+set_target_properties(blender360 PROPERTIES C_STANDARD 17 C_EXTENSIONS ON LINKER_LANGUAGE CXX)
+target_include_directories(blender360 PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
+target_link_libraries(blender360 PRIVATE ${OBJETOS})
+target_link_libraries(blender360 PRIVATE "${LIBS}/libjpeg.a" "${LIBS}/libpng.a" "${LIBS}/libz.a")
+xsdk_add_shaders(blender360 v.vert cor.frag tex.frag)
+xsdk_add_xex(blender360 NAME "Blender 2.26")
