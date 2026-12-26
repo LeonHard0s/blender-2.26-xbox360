@@ -6,19 +6,16 @@ Port não oficial (beta) do Blender 2.26, sem Python, como homebrew para Xbox 36
 
 ![Blender rodando no Xbox 360](img/blender-no-360.png)
 
-## O que funciona (testado num console com BadUpdate, via Rock Band Blitz)
+## O que funciona 
 
 - Interface, cursor pelo analógico, modelagem e modo de edição
 - Abrir `.blend` feito no PC
 - Render
 
 ## O que ainda falta ou não foi testado
-
-- Salvar arquivos no console (não testado)
-- Texturas e controles deslizantes (não testados no console)
 - Teclado e mouse USB (sem suporte)
 
-**Atenção:** é beta. Guarde cópia dos seus arquivos. Use o console destravado sempre offline, pelo risco de banimento.
+**Atenção:** é beta.
 
 ## Controles
 
