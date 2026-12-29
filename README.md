@@ -6,6 +6,8 @@ Port não oficial (beta) do Blender 2.26, sem Python, como homebrew para Xbox 36
 
 ![Blender rodando no Xbox 360](img/blender-no-360.png)
 
+**Também tem versão para PS3:** veja a pasta [`ps3/`](ps3/README.md).
+
 ## O que funciona 
 
 - Interface, cursor pelo analógico, modelagem e modo de edição
