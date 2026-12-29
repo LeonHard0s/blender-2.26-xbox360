@@ -13,9 +13,10 @@ Port não oficial (beta) do Blender 2.26, sem Python, como homebrew para Xbox 36
 - Interface, cursor pelo analógico, modelagem e modo de edição
 - Abrir `.blend` feito no PC
 - Render
+- mouse e tlecado no ps3
 
 ## O que ainda falta ou não foi testado
-- Teclado e mouse USB (sem suporte)
+- Teclado e mouse USB (sem suporte no 360)
 
 **Atenção:** é beta.
 
