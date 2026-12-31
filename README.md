@@ -1,4 +1,4 @@
-# Blender 2.26 no Xbox 360
+# Blender 2.26 no Xbox 360 e ps3
 
 Port não oficial (beta) do Blender 2.26, sem Python, como homebrew para Xbox 360, feito com o [xsdk](https://github.com/xenosworks/xsdk).
 
